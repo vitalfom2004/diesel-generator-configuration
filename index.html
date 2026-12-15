@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Сравните открытую раму, кожух, контейнер и шасси для дизельного генератора по условиям вашего объекта. Скачайте лист вопросов инженеру.">
+  <title>Исполнение ДГУ · Рама, кожух, контейнер или шасси</title>
+  <style>
+    :root{font:16px/1.5 system-ui,-apple-system,Arial,sans-serif;color:#222d36;background:#f5f2eb;--ink:#222d36;--muted:#546370;--line:#dbd8d0;--blue:#184a92;--gold:#ffbb46}
+    *{box-sizing:border-box} body,h1,h2,h3,p,ul,fieldset{margin:0}body{overflow-wrap:anywhere}
+    button,select,input{font:inherit;color:inherit;min-width:0}button,select{cursor:pointer}
+    button,select,input{border-radius:8px;min-height:44px;background:white;border:1px solid #bdc3c6;padding:10px 12px}
+    select,input{display:block;width:100%;margin-top:5px;font-weight:400;font-size:16px}
+    button{font-weight:650;font-size:14px}button:hover{border-color:var(--blue)}
+    button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #166acc;outline-offset:3px}
+    button.major{background:var(--ink);border-color:var(--ink);color:#fff}button.major:hover{background:#324454}
+    .wrap{max-width:1280px;margin:auto;padding:0 clamp(16px,4vw,46px) 25px}
+    header,.buttons,footer,.between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{border-bottom:1px solid var(--line);padding:19px 0}
+    .brand{display:flex;gap:11px;align-items:center;font-size:18px;font-weight:750;letter-spacing:-.03em}
+    .brand svg{background:var(--gold);border-radius:8px;width:34px;height:34px}
+    .code{font:650 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+    h1{font-size:clamp(34px,4vw,52px);line-height:1.04;letter-spacing:-.05em;max-width:930px;text-wrap:balance}
+    .lead{padding:clamp(22px,3vw,34px) 0}
+    .lead p{margin-top:12px;color:var(--muted);max-width:740px;font-size:clamp(16px,1.55vw,18px)}
+    h2{font-size:22px;line-height:1.23;letter-spacing:-.025em}h3{font-size:19px;line-height:1.25;letter-spacing:-.025em}
+    .layout{display:grid;grid-template-columns:minmax(275px,.78fr) minmax(0,2fr);align-items:start;gap:24px}
+    .layout>*{min-width:0}.panel{padding:21px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+    .filters{display:grid;gap:13px}.filters label{font-size:14px;font-weight:650;min-width:0}
+    .muted,footer{font-size:14px;color:var(--muted)}
+    .reset{border:none;text-decoration:underline;text-underline-offset:3px;padding:4px 0;color:var(--blue)}
+    .buttons{justify-content:flex-start;gap:8px}.buttons button{flex-grow:1}
+    .intro{background:var(--ink);color:white;padding:21px 24px;border-radius:16px;margin-bottom:16px}
+    .intro .code{color:var(--gold)}.intro h2{font-size:clamp(23px,2.4vw,30px);margin:7px 0}.intro p{color:#e0e7eb;font-size:15px}
+    .jump{display:none}.matrix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+    .item{display:flex;flex-direction:column;min-width:0;gap:10px;padding:17px;border-radius:14px;background:white;border:1px solid var(--line)}
+    .item.highlight{border:2px solid #3968a6;padding:16px}
+    .item .tag{font-size:12px;color:#42505d;border-radius:5px;padding:4px 7px;background:#eef0f2;font-weight:670;line-height:1.25}
+    .highlight .tag{background:#e2ecfe;color:#14447e}
+    .draw{display:block;width:100%;height:90px;background:linear-gradient(to bottom,#f8f8f6,#eeede7);border-radius:8px}
+    .item p{font-size:14px}.item .reason{font-size:15px;font-weight:580;line-height:1.42}
+    .item .check{margin-top:auto;color:#435261;padding-top:10px;border-top:1px solid var(--line)}
+    .check b{font-weight:660;color:var(--ink)}
+    #questions{margin:12px 0 0;padding-left:23px}#questions li{margin-top:8px}
+    .bottom{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:24px;align-items:start}
+    .bottom h2{margin-bottom:10px}.export{background:#ece8dc;border-color:#dad5c6}.export p{margin-bottom:14px}
+    #message{margin:8px 0 0}.result-placeholder{color:var(--muted)}
+    footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}footer p{max-width:460px}footer nav{display:flex;gap:14px;flex-wrap:wrap}
+    a{color:var(--blue);text-underline-offset:4px} #decision{scroll-margin-top:12px}
+    @media(max-width:930px){.layout{grid-template-columns:1fr;gap:16px}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters .wide{grid-column:1/-1}.jump{display:inline-block;font-size:15px;font-weight:650}.bottom{grid-template-columns:1fr;gap:16px;margin-top:16px}}
+    @media(max-width:610px){header{padding:13px 0}.brand{font-size:16px}.brand svg{width:30px;height:30px}.lead{padding:23px 0}.matrix,.filters{grid-template-columns:1fr}.filters{gap:11px}.panel,.intro{padding:16px}.item{gap:9px}.draw{height:83px}.code{font-size:11px}footer nav{gap:12px}h2{font-size:20px}}
+    @media(max-width:375px){header>.code{display:none}}
+    @media print{body{background:white}.wrap{max-width:none;padding:0}.layout,.bottom{display:block}.filters{display:grid;grid-template-columns:1fr 1fr}.item,.intro,.panel{break-inside:avoid}.buttons,.reset,.jump,footer,.export,.draw{display:none}.intro,.intro p,.intro .code{background:white;color:black}.matrix{grid-template-columns:1fr 1fr}.filters .wide{grid-column:1/-1}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="#233140" stroke-width="2.1" stroke-linejoin="round"><path d="M6 24V12l12-6 12 6v12l-12 6zM6 12l12 6 12-6M18 18v12M12 9l12 6v6"/></svg>
+        ДГУ · Исполнение
+      </div>
+      <span class="code">Лист подбора</span>
+    </header>
+    <main>
+      <section class="lead">
+        <h1>Рама, кожух, контейнер или&nbsp;шасси?</h1>
+        <p>Сравните исполнения дизельного генератора по месту работы и условиям перевозки. Скачайте вопросы, которые помогут инженеру подготовить предложение.</p>
+      </section>
+      <noscript>Для подбора включите JavaScript в браузере.</noscript>
+      <div class="layout">
+        <section class="filters panel" id="settings" aria-labelledby="filter-title">
+          <div class="between wide"><h2 id="filter-title">Ваш объект</h2><button class="reset" id="reset" type="button">Сбросить</button></div>
+          <div id="fields" style="display:contents"></div>
+          <label class="wide">Дополнительные условия
+            <input id="note" type="text" maxlength="400" placeholder="Например, узкие ворота" autocomplete="off">
+          </label>
+          <div class="buttons wide">
+            <button type="button" id="example">Пример для стройки</button>
+          </div>
+          <p class="muted wide">Результат меняется сразу. Пример заменяет введённые условия.</p>
+          <a class="jump wide" href="#decision">К сравнению вариантов ↓</a>
+        </section>
+        <section id="decision" aria-label="Сравнение исполнений">
+          <div class="intro" aria-live="polite">
+            <span class="code">Что обсудить с поставщиком</span>
+            <h2 id="headline">Уточните место работы</h2>
+            <p id="reason"></p>
+          </div>
+          <div id="matrix" class="matrix"></div>
+        </section>
+      </div>
+      <div class="bottom">
+        <section class="panel">
+          <h2>Что обязательно уточнить</h2>
+          <p class="muted">Список зависит от ваших ответов. Просите письменное подтверждение для конкретной модели.</p>
+          <ol id="questions"></ol>
+        </section>
+        <section class="panel export">
+          <h2>Лист сравнения</h2>
+          <p>Файл содержит ваши условия, аргументы по всем четырём вариантам и вопросы поставщику. Можно приложить к запросу расчёта.</p>
+          <div class="buttons">
+            <button class="major" type="button" id="text">Скачать TXT</button>
+            <button type="button" id="json">JSON</button>
+            <button type="button" id="print">Печать</button>
+          </div>
+          <p class="muted" id="message" role="status">Работает на вашем устройстве. Заявка не отправляется.</p>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <p>«Технозион» · Предварительное сравнение. Исполнение, проект размещения и допустимость перевозки подтверждает специалист.</p>
+      <nav aria-label="Ссылки на сайты Технозиона">
+        <a target="_blank" rel="noopener noreferrer" href="https://tehnozion.com/articles/otkrytaya-dgu-kozhuh-konteyner?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=dgu_config&amp;utm_content=tool_guide">Обзор исполнений ↗</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://tz-krd.ru/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=dgu_config&amp;utm_content=tool_plant">Запросить расчёт ↗</a>
+      </nav>
+    </footer>
+  </div>
+  <script id="logic">
+    'use strict';
+    const options = [
+      ['site','Место работы',{unknown:'Ещё выбираем',inside:'Подготовленное помещение',outside:'Открытая площадка'}],
+      ['mobility','Переезды',{unknown:'Пока неизвестно',fixed:'Постоянное место',rare:'Редкая перебазировка',often:'Частые переезды'}],
+      ['climate','Климат площадки',{unknown:'Предстоит уточнить',normal:'Есть данные по температуре',winter:'Зимняя эксплуатация'}],
+      ['access','Как обслуживать установку',{unknown:'Пока неизвестно',outside:'Достаточно доступа снаружи',inside:'Нужен внутренний проход'}],
+      ['noise','Ограничения по шуму',{unknown:'Замеры не проводили',specified:'Есть требования по шуму',none:'Нет особых требований'}],
+      ['space','Место и подъезд',{unknown:'Размеры не проверены',limited:'Есть ограничения',free:'Есть запас места'}]
+    ];
+    const models = [
+      {id:'frame',name:'Открытая рама',strength:'Доступ к узлам без внешнего корпуса.',cost:'Условия эксплуатации обеспечивает проект помещения.',ask:'Какие требования к помещению подтвердит проектировщик?'},
+      {id:'canopy',name:'Кожух',strength:'Закрытое исполнение с наружным доступом для обслуживания.',cost:'Размеры дверей и свободное место могут ограничивать доступ.',ask:'Какие условия среды и шум подтверждены для этой модели?'},
+      {id:'container',name:'Контейнер',strength:'Можно запросить внутренний проход и климатическое исполнение.',cost:'В габариты поставки и смету входят дополнительные конструктивные решения.',ask:'Включены ли проход, климатическое оснащение, доставка и разгрузка?'},
+      {id:'chassis',name:'Шасси',strength:'Позволяет рассмотреть регулярную перевозку между объектами.',cost:'Массу, габариты, документы и способ перевозки проверяют отдельно.',ask:'С чем совместимо шасси по паспорту и каковы условия перевозки?'}
+    ];
+    function compare(input = {}) {
+      const values = {};
+      const conditions = options.map(([key, title, variants]) => {
+        const value = input[key] ?? 'unknown';
+        if (!Object.hasOwn(variants,value)) throw new RangeError('Неизвестный ответ для поля ' + key);
+        values[key] = value;
+        return title + ' — ' + variants[value];
+      });
+      const note = String(input.note ?? '').trim();
+      if (note) conditions.push('Дополнительные условия — ' + note);
+      const {site,mobility,climate,access,noise,space} = values;
+      const indoor = site === 'inside';
+      const outdoor = site === 'outside';
+      const passage = access === 'inside';
+      const cold = climate === 'winter';
+      const frequent = mobility === 'often';
+      let shortlist = [];
+      let headline = 'Сначала уточните место работы';
+      let reason = 'Для рамы нужен проект помещения. Для уличной площадки сравните защищённые исполнения по паспорту.';
+      if (indoor) {
+        shortlist = ['frame'];
+        headline = 'Начните с открытой рамы';
+        reason = 'Запросите требования к помещению. Стоимость его подготовки добавьте к цене станции.';
+      } else if (outdoor && passage) {
+        shortlist = ['container'];
+        headline = 'Запросите контейнер с проходом';
+        reason = 'Попросите чертёж с внутренним пространством для сервиса. Внутренний проход должен быть указан в предложении.';
+      } else if (outdoor) {
+        shortlist = ['canopy','container'];
+        headline = 'Сравните кожух и контейнер';
+        reason = cold ? 'Для обоих исполнений уточните температуру запуска и работы. Отдельно запросите цену зимних опций.' :
+          'Попросите сметы на одну модель ДГУ с разными корпусами. Сравните доступ для сервиса и стоимость размещения.';
+      }
+      if (frequent) {
+        shortlist.push('chassis');
+        reason += ' Для частых переездов запросите также шасси и подтверждение совместимости. Шасси само по себе не задаёт тип корпуса.';
+      }
+      if (space==='limited') reason += ' До выбора проверьте габариты и подъезд по чертежу.';
+      const choices = models.map(item => {
+        const active = shortlist.includes(item.id);
+        const details = {
+          frame: indoor ? 'Помещение уже предусмотрено.' : outdoor ? 'Без отдельного проекта защиты площадки этот вариант отложите.' : 'Сначала подтвердите помещение.',
+          canopy: passage ? 'Запрошен внутренний проход. Для обычного кожуха его нельзя предполагать.' :
+            indoor ? 'Проверьте, есть ли причина добавлять корпус в помещение.' : 'Проверьте условия наружного размещения и доступ через двери.',
+          container: indoor ? 'Сравните с затратами на подготовку существующего помещения.' : passage ? 'Проверьте реальную ширину прохода на чертеже.' : 'Уточните оснащение и габариты, включая выступающие части.',
+          chassis: frequent ? 'Проверьте совместимость оборудования и транспортной платформы.' :
+            mobility === 'rare' ? 'Сравните покупку шасси и стоимость отдельной перевозки.' :
+            mobility === 'fixed' ? 'При постоянном размещении регулярных перевозок нет.' : 'Уточните частоту и маршрут перевозок.'
+        };
+        return {...item, active, status:active ? (item.id==='chassis'?'Запросить отдельно':'Запросить расчёт') :
+          ((item.id==='frame' && outdoor) || (item.id==='canopy' && passage) ? 'Есть ограничение' : 'Для сравнения'), detail:details[item.id]};
+      });
+      const questions = [
+        'Какая модель и какой режим мощности соответствуют нагрузкам объекта? Какие данные нужны для проверки расчёта?',
+        'Каковы масса с оснащением, габариты поставки и зоны доступа для обслуживания по чертежу?',
+        'Что входит в цену корпуса, опций, перевозки, разгрузки, размещения и ввода в эксплуатацию?'
+      ];
+      if (site === 'unknown') questions.push('Какие места размещения доступны и кто проверит их пригодность?');
+      if (indoor) questions.push('Кто подтвердит пригодность помещения и объём его подготовки по проекту?');
+      if (outdoor || cold || climate === 'unknown') questions.push('Какие температуры запуска, работы и хранения, осадки и другие условия допускает паспорт? Что включено в климатический пакет?');
+      if (passage) questions.push('Какие операции обслуживания возможны внутри и какие размеры проходов отражены на плане?');
+      if (noise !== 'none') questions.push('Для какой нагрузки и расстояния указан уровень шума? Как поставщик подтвердит требования в контрольной точке?');
+      if (space !== 'free') questions.push('Кто проверит маршрут доставки, доступ техники и соответствие площадки габаритам?');
+      if (mobility !== 'fixed') questions.push('Какова частота переездов, какие документы нужны на перевозку и подтверждена ли совместимость шасси с полной массой установки?');
+      return {conditions, headline, reason, choices, questions};
+    }
+    function makeText(report) {
+      return [
+        'Сравнение исполнений ДГУ',
+        report.conditions.join('\n'),
+        report.headline + '\n' + report.reason,
+        ...report.choices.map(x => [x.name + ' · ' + x.status, x.detail, x.strength, x.cost, x.ask].join('\n')),
+        'Вопросы для расчёта\n' + report.questions.map((q,i) => (i+1) + '. ' + q).join('\n'),
+        'Предварительное сравнение. Исполнение, проект размещения и допустимость перевозки подтверждает специалист.'
+      ].join('\n\n');
+    }
+  </script>
+  <script id="ui">
+    'use strict';
+    const byId = id => document.getElementById(id);
+    const make = (tag, text, cls) => {
+      const el = document.createElement(tag);
+      if (text) el.textContent = text;
+      if (cls) el.className = cls;
+      return el;
+    };
+    const drawings = {
+      frame:'M25 67h151v7H25z M34 26h31v41H34z M39 31v31m6-31v31m6-31v31m6-31v31 M65 38h9v16h-9 M74 32h47v35H74z M79 24h36v8H79z M87 24v-8h34 M127 38h33l9 8v14h-42z M121 42h6v15h-6 M138 38v22m19-22v22 M78 45h39m-39 9h39',
+      canopy:'M25 67h150v7H25z M28 67V27l5-5h134l5 5v40H28 M39 30h32v29H39z M81 30h35v29H81z M126 30h35v29h-35z M44 36h22m-22 6h22m-22 6h22m-22 6h22 M88 37h20v7H88z M109 48v6 M130 48v6 M55 21v-6h23',
+      container:'M19 18h162v56H19z M23 23h154v46H23z M30 29h32v33H30z M35 35h22m-22 6h22m-22 6h22m-22 6h22 M70 23v46m6-46v46m6-46v46m6-46v46m6-46v46 M103 28h28v41h-28z M110 49v6 M140 23v46m6-46v46m6-46v46m6-46v46m6-46v46m6-46v46',
+      chassis:'M20 53h132v7H20z M27 21h118v32H27z M35 28h28v18H35z M40 34h18m-18 6h18 M72 28h28v18H72z M108 28h28v18h-28z M152 57l23 8h13 M64 60l-6 7m68-7l6 7 M92 70a11 11 0 1 1-22 0a11 11 0 1 1 22 0 M119 70a11 11 0 1 1-22 0a11 11 0 1 1 22 0 M81 67v6m27-6v6'
+    };
+    function icon(id) {
+      const ns = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(ns,'svg');
+      svg.setAttribute('viewBox','0 0 200 92');
+      svg.setAttribute('aria-hidden','true');
+      svg.setAttribute('class','draw');
+      const drawing = document.createElementNS(ns,'path');
+      drawing.setAttribute('d',drawings[id]);
+      drawing.setAttribute('fill','none');
+      drawing.setAttribute('stroke','#294862');
+      drawing.setAttribute('stroke-width','2.1');
+      drawing.setAttribute('stroke-linejoin','round');
+      svg.append(drawing);
+      return svg;
+    }
+    options.forEach(([key, title, variants]) => {
+      const label = make('label',title);
+      const field = make('select');
+      field.id = key;
+      for (const [value,name] of Object.entries(variants)) field.add(new Option(name,value));
+      label.append(field);
+      byId('fields').append(label);
+    });
+    let report;
+    function update() {
+      const data = Object.fromEntries(options.map(([key]) => [key,byId(key).value]));
+      report = compare({...data,note:byId('note').value});
+      byId('headline').textContent = report.headline;
+      byId('reason').textContent = report.reason;
+      byId('questions').replaceChildren(...report.questions.map(text => make('li',text)));
+      byId('matrix').replaceChildren(...report.choices.map(x => {
+        const card = make('article', '', x.active ? 'item highlight' : 'item');
+        const row = make('div','','between');
+        row.append(make('h3',x.name),make('span',x.status,'tag'));
+        const ask = make('p','','check');
+        ask.append(make('b','Уточнить. '), x.ask);
+        card.append(row,icon(x.id),make('p',x.detail,'reason'),make('p',x.strength+' '+x.cost),ask);
+        return card;
+      }));
+      byId('message').textContent = 'Работает на вашем устройстве. Заявка не отправляется.';
+    }
+    function fill(data) {
+      options.forEach(([key]) => { byId(key).value = data[key] || 'unknown'; });
+      byId('note').value = data.note || '';
+      update();
+    }
+    function download(json) {
+      const content = json ? JSON.stringify(report,null,2) : makeText(report);
+      const link = make('a');
+      link.href = URL.createObjectURL(new Blob([content],{type:json?'application/json':'text/plain;charset=utf-8'}));
+      link.download = 'dgu-configuration.'+(json?'json':'txt');
+      document.body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href),30000);
+      byId('message').textContent = 'Подготовлен файл '+link.download+'. Если загрузка недоступна, используйте печать.';
+    }
+    byId('settings').addEventListener('input',update);
+    byId('reset').addEventListener('click',() => fill({}));
+    byId('example').addEventListener('click',() => fill({site:'outside',mobility:'often',climate:'winter',access:'outside',noise:'specified',space:'limited',note:'Стройплощадка с переездами между участками'}));
+    byId('text').addEventListener('click',() => download(false));
+    byId('json').addEventListener('click',() => download(true));
+    byId('print').addEventListener('click',() => window.print());
+    update();
+  </script>
+</body>
+</html>
