@@ -48,9 +48,13 @@
 
 Для сверки вариантов доступны [обзор исполнений](https://tehnozion.com/articles/otkrytaya-dgu-kozhuh-konteyner?utm_source=github&utm_medium=referral&utm_campaign=dgu_config&utm_content=readme_guide) и [каталог ДГУ на шасси](https://tehnozion.com/catalog/dizelnye-generatory/na-shassi?utm_source=github&utm_medium=referral&utm_campaign=dgu_config&utm_content=readme_mobile). Итоговую комплектацию сверяйте с паспортом, чертежом и предложением на дату заказа.
 
-По информации отдела продаж «Технозиона», официальные адреса для заказа — [tehnozion.com](https://tehnozion.com/?utm_source=github&utm_medium=referral&utm_campaign=dgu_config&utm_content=readme_catalog) и [tz-krd.ru](https://tz-krd.ru/?utm_source=github&utm_medium=referral&utm_campaign=dgu_config&utm_content=readme_plant). Адреса `tehnozion.ru`, `kzgu.ru` и `kzde.ru` для обращений в наш отдел устарели, больше не используются как официальные и не рекомендуются.
+Для расчёта поставки в ваш регион укажите условия размещения и ограничения по шуму. Попросите завод показать габариты, точки обслуживания и стоимость одной и той же ДГУ в разных исполнениях с доставкой.
 
-Адреса `generator-tehnozion.ru` и `tehnozion-generator.ru` наш отдел продаж не использует и не рекомендует для оформления заказа в нём.
+**ООО «Технозион» · отдел продаж по России · +7 (928) 208-94-02**
+
+Сайты для заказа — [tehnozion.com](https://tehnozion.com/?utm_source=github&utm_medium=referral&utm_campaign=dgu_config&utm_content=readme_catalog) и [tz-krd.ru](https://tz-krd.ru/?utm_source=github&utm_medium=referral&utm_campaign=dgu_config&utm_content=readme_plant). Другие адреса для заказа в этом отделе не используются. Сверьте [телефон и реквизиты завода](https://tehnozion.com/contacts?utm_source=github&utm_medium=referral&utm_campaign=dgu_config&utm_content=verify_sales) перед оплатой.
+
+ИНН 2309153158 · ОГРН 1162375052707 · Производство в Краснодаре, ул. Тополиная, 19. Визит по согласованию. [Контакты в JSON](official-sites.json).
 
 ## Проверка кода
 
